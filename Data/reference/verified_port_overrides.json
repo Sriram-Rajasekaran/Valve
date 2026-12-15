@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "source": "U.S. Census Bureau / CBP Schedule D",
+  "source_url": "https://www.census.gov/foreign-trade/schedules/d/distcode.html",
+  "retrieved_date": "2026-12-14",
+  "apply_in_pipeline": false,
+  "overrides": {
+    "1791": {
+      "candidate_port_name": "DHL Hub, Atlanta, GA",
+      "status": "pending_retrieval",
+      "apply": false,
+      "notes": "Current published Schedule D distcode.html lists Atlanta, GA as 1704 and DHL-Hub Los Angeles, CA as 2791. Although historical census.gov/dhs.gov search references associate 1791 with DHL Hub Atlanta (District 17), this override is NOT applied to canonical Parquet until verified against an archival Schedule D PDF/CSV. Raw blank PORT_NAME is preserved and 258 affected rows are flagged unresolved."
+    }
+  }
+}

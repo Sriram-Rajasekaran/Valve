@@ -1,0 +1,67 @@
+{
+  "run_timestamp_utc": "2026-12-14T08:18:20.596682+00:00",
+  "all_clean": true,
+  "files_audited": {
+    "DATA_README.md": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "docs/REFERENCE_DATA_SOURCES.md": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "docs/PARQUET_DATA_DICTIONARY.md": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "docs/RECONCILIATION_RULES.md": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "docs/DATA_ENGINEERING_PLAN.md": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "data/reference/reference_registry.json": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "data/reference/country_grouping_reference.json": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    },
+    "data/reference/verified_port_overrides.json": {
+      "stale_hits": {
+        "stale_21622": false,
+        "stale_1791_resolved_override": false
+      },
+      "clean": true
+    }
+  },
+  "corrections_applied": [
+    "DATA_README.md: replaced stale 21,622 / 3-code claim with 1 world_total + 13 country_group + 7 regional_aggregate + 215 individual_country + PORT='-' + STATE='-'.",
+    "docs/DATA_ENGINEERING_PLAN.md: updated summary-row list to all 21 country aggregate codes + PORT='-' + STATE='-' and noted 4000=Iceland.",
+    "docs/REFERENCE_DATA_SOURCES.md: removed contradictory '1791 resolved via verified override' text in schedule_d_full_ports entry."
+  ]
+}

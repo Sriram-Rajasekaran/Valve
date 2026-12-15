@@ -1,0 +1,138 @@
+{
+  "reference_id": "census_country_grouping_codes",
+  "version": "1.0.0",
+  "publisher": "U.S. Census Bureau",
+  "source_url": "https://www.census.gov/foreign-trade/reference/guides/Guide_to_International_Trade_Datasets.pdf",
+  "retrieval_date": "2026-12-14",
+  "applicable_vintage": "2013-01 to 2026-09 (S&PC/country_*.json)",
+  "license_notes": "U.S. federal government public data",
+  "notes": "Explicit non-detail CTY_CODE classifications observed in S&PC/country_*.json. Remaining 215 codes sum exactly to world_total '-' (diff = 0.00).",
+  "codes": {
+    "-": {
+      "official_name": "TOTAL FOR ALL COUNTRIES",
+      "entity_type": "world_total",
+      "summary_type": "world_total",
+      "is_summary_row": true
+    },
+    "0001": {
+      "official_name": "OPEC",
+      "entity_type": "country_group",
+      "summary_type": "opec_bloc",
+      "is_summary_row": true
+    },
+    "0003": {
+      "official_name": "EUROPEAN UNION",
+      "entity_type": "country_group",
+      "summary_type": "european_union_bloc",
+      "is_summary_row": true
+    },
+    "0014": {
+      "official_name": "PACIFIC RIM COUNTRIES",
+      "entity_type": "country_group",
+      "summary_type": "pacific_rim_group",
+      "is_summary_row": true
+    },
+    "0017": {
+      "official_name": "CAFTA-DR",
+      "entity_type": "country_group",
+      "summary_type": "cafta_dr_group",
+      "is_summary_row": true
+    },
+    "0020": {
+      "official_name": "USMCA (NAFTA)",
+      "entity_type": "country_group",
+      "summary_type": "usmca_nafta_group",
+      "is_summary_row": true
+    },
+    "0021": {
+      "official_name": "TWENTY LATIN AMERICAN REPUBLICS",
+      "entity_type": "country_group",
+      "summary_type": "latin_american_republics_group",
+      "is_summary_row": true
+    },
+    "0022": {
+      "official_name": "OECD",
+      "entity_type": "country_group",
+      "summary_type": "oecd_group",
+      "is_summary_row": true
+    },
+    "0023": {
+      "official_name": "NATO",
+      "entity_type": "country_group",
+      "summary_type": "nato_group",
+      "is_summary_row": true
+    },
+    "0024": {
+      "official_name": "LAFTA",
+      "entity_type": "country_group",
+      "summary_type": "lafta_group",
+      "is_summary_row": true
+    },
+    "0025": {
+      "official_name": "EURO AREA",
+      "entity_type": "country_group",
+      "summary_type": "euro_area_group",
+      "is_summary_row": true
+    },
+    "0026": {
+      "official_name": "APEC",
+      "entity_type": "country_group",
+      "summary_type": "apec_group",
+      "is_summary_row": true
+    },
+    "0027": {
+      "official_name": "ASEAN",
+      "entity_type": "country_group",
+      "summary_type": "asean_group",
+      "is_summary_row": true
+    },
+    "0028": {
+      "official_name": "CACM",
+      "entity_type": "country_group",
+      "summary_type": "cacm_group",
+      "is_summary_row": true
+    },
+    "1XXX": {
+      "official_name": "NORTH AMERICA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_north_america",
+      "is_summary_row": true
+    },
+    "2XXX": {
+      "official_name": "CENTRAL AMERICA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_central_america",
+      "is_summary_row": true
+    },
+    "3XXX": {
+      "official_name": "SOUTH AMERICA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_south_america",
+      "is_summary_row": true
+    },
+    "4XXX": {
+      "official_name": "EUROPE",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_europe",
+      "is_summary_row": true
+    },
+    "5XXX": {
+      "official_name": "ASIA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_asia",
+      "is_summary_row": true
+    },
+    "6XXX": {
+      "official_name": "AUSTRALIA AND OCEANIA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_australia_oceania",
+      "is_summary_row": true
+    },
+    "7XXX": {
+      "official_name": "AFRICA",
+      "entity_type": "regional_aggregate",
+      "summary_type": "region_africa",
+      "is_summary_row": true
+    }
+  }
+}

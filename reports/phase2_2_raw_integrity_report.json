@@ -1,0 +1,107 @@
+{
+  "run_timestamp_utc": "2026-12-14T08:18:20.596682+00:00",
+  "branch": "feature/enterprise-data-foundation",
+  "baseline_commit": "d06ff619c45ccaef4c432289d2e446f747df3ee6",
+  "original_tracked_file_count": 281,
+  "git_diff_stat": "",
+  "all_original_tracked_files_unchanged": true,
+  "parquet_outputs": {
+    "trade/imports_hs10": {
+      "rows": 12261,
+      "columns": 16,
+      "has_source_file_column": true,
+      "size_bytes": 451808,
+      "schema_metadata": {
+        "dataset_family": "imports_hs10",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "trade/exports_hs10": {
+      "rows": 10653,
+      "columns": 13,
+      "has_source_file_column": true,
+      "size_bytes": 159030,
+      "schema_metadata": {
+        "dataset_family": "exports_hs10",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "trade/country_imports_hs10": {
+      "rows": 501902,
+      "columns": 18,
+      "has_source_file_column": true,
+      "size_bytes": 6170792,
+      "schema_metadata": {
+        "dataset_family": "country_imports_hs10",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "trade/port_imports_hs6": {
+      "rows": 115150,
+      "columns": 16,
+      "has_source_file_column": true,
+      "size_bytes": 1237113,
+      "schema_metadata": {
+        "dataset_family": "port_imports_hs6",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "trade/state_imports_hs6": {
+      "rows": 52598,
+      "columns": 13,
+      "has_source_file_column": true,
+      "size_bytes": 1215317,
+      "schema_metadata": {
+        "dataset_family": "state_imports_hs6",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "manufacturing": {
+      "rows": 885,
+      "columns": 14,
+      "has_source_file_column": true,
+      "size_bytes": 21040,
+      "schema_metadata": {
+        "dataset_family": "manufacturing",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "economic_census": {
+      "rows": 65064,
+      "columns": 16,
+      "has_source_file_column": true,
+      "size_bytes": 726890,
+      "schema_metadata": {
+        "dataset_family": "economic_census",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    },
+    "wholesale": {
+      "rows": 14452,
+      "columns": 12,
+      "has_source_file_column": true,
+      "size_bytes": 90367,
+      "schema_metadata": {
+        "dataset_family": "wholesale",
+        "schema_version": "1.0.0",
+        "transform_version": "2.0.0",
+        "vintage_status": "single_snapshot_revised_no_alfred"
+      }
+    }
+  },
+  "windows_case_note": "On Windows, data/processed/ and data/reference/ share physical directory Data/ with tracked Data/imports, Data/exports, Data/aies,asm; no tracked file was overwritten."
+}
