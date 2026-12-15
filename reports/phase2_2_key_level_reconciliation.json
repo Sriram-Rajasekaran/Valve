@@ -1,0 +1,78 @@
+{
+  "run_timestamp_utc": "2026-12-14T08:18:20.596682+00:00",
+  "overall_pipeline_status": "REVIEW_REQUIRED",
+  "checks": {
+    "country_individual_vs_world_total_hs10_month": {
+      "check": "country_individual_vs_world_total_hs10_month",
+      "keys": [
+        "hs10_code",
+        "year_month"
+      ],
+      "value_col": "gen_val_mo",
+      "abs_tolerance": 0.01,
+      "status": "PASSED",
+      "keys_tested": 10065,
+      "mismatched_keys": 0,
+      "left_only_keys": 0,
+      "right_only_keys": 0,
+      "left_grand_total": 215479193408.0,
+      "right_grand_total": 215479193408.0,
+      "max_abs_diff": 0.0,
+      "max_rel_diff": 0.0,
+      "example_mismatches": []
+    },
+    "port_detail_vs_port_aggregate_hs6_month": {
+      "check": "port_detail_vs_port_aggregate_hs6_month",
+      "keys": [
+        "hs6_code",
+        "year_month"
+      ],
+      "value_col": "gen_val_mo",
+      "abs_tolerance": 0.01,
+      "status": "PASSED",
+      "keys_tested": 990,
+      "mismatched_keys": 0,
+      "left_only_keys": 0,
+      "right_only_keys": 0,
+      "left_grand_total": 215479193408.0,
+      "right_grand_total": 215479193408.0,
+      "max_abs_diff": 0.0,
+      "max_rel_diff": 0.0,
+      "example_mismatches": []
+    },
+    "state_detail_vs_state_total_hs6_month": {
+      "check": "state_detail_vs_state_total_hs6_month",
+      "keys": [
+        "hs6_code",
+        "year_month"
+      ],
+      "value_col": "gen_val_mo",
+      "abs_tolerance": 0.01,
+      "status": "PASSED",
+      "keys_tested": 990,
+      "mismatched_keys": 0,
+      "left_only_keys": 0,
+      "right_only_keys": 0,
+      "left_grand_total": 215479193408.0,
+      "right_grand_total": 215479193408.0,
+      "max_abs_diff": 0.0,
+      "max_rel_diff": 0.0,
+      "example_mismatches": []
+    },
+    "imports_vs_country_world_total_hs10_month": {
+      "check": "imports_vs_country_world_total",
+      "status": "PASSED",
+      "abs_tolerance": 0.01,
+      "overlapping_hs10_month_rows": 10065,
+      "imports_total_rows": 12261,
+      "country_world_total_rows": 10065,
+      "imports_gen_val_sum_overlap": 215479193408.0,
+      "country_gen_val_sum_overlap": 215479193408.0,
+      "max_gen_val_abs_diff": 0.0,
+      "max_cal_dut_abs_diff": 0.0,
+      "gen_val_mismatch_rows": 0,
+      "cal_dut_mismatch_rows": 0,
+      "note": "Inner join covers 2013-01..2026-09 (165 mo). Data/imports starts at 2010-01."
+    }
+  }
+}

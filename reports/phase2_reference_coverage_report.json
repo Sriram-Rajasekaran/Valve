@@ -1,0 +1,160 @@
+{
+  "pipeline_metadata": {
+    "run_timestamp_utc": "2026-12-14T08:40:35.624513+00:00",
+    "git": {
+      "branch": "feature/enterprise-data-foundation",
+      "commit": "d06ff619c45ccaef4c432289d2e446f747df3ee6"
+    },
+    "transform_version": "2.2.0",
+    "schema_version": "1.0.0",
+    "vintage_status": "single_snapshot_revised_no_alfred"
+  },
+  "registry_version": "1.1.0",
+  "total_references": 10,
+  "status_counts": {
+    "pending_retrieval": 8,
+    "verified": 2
+  },
+  "pending_references": [
+    "port_1791_schedule_d",
+    "hs10_hs6_descriptions",
+    "schedule_d_full_ports",
+    "state_code_lookup",
+    "mwts_data_type_codes",
+    "concordance_hts_schedule_b",
+    "concordance_hs_naics",
+    "concordance_naics_2017_2022"
+  ],
+  "sources": [
+    {
+      "reference_id": "census_country_grouping_codes",
+      "name": "U.S. Census International Trade Country Grouping & Regional Codes",
+      "status": "verified",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/foreign-trade/reference/guides/Guide_to_International_Trade_Datasets.pdf",
+      "retrieval_date": "2026-12-14",
+      "effective_period": "2013-01 to 2026-09",
+      "version": "1.0.0",
+      "license_notes": "U.S. federal government public data",
+      "local_path": "data/reference/country_grouping_reference.json",
+      "notes": "Classifies 1 world_total ('-'), 13 country_group codes (0001..0028), and 7 regional_aggregate codes (1XXX..7XXX). Remaining 215 individual countries sum exactly to world_total (diff = 0.00)."
+    },
+    {
+      "reference_id": "port_1791_schedule_d",
+      "name": "U.S. Census Schedule D Port Code 1791",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau / CBP",
+      "source_url": "https://www.census.gov/foreign-trade/schedules/d/distcode.html",
+      "retrieval_date": "2026-12-14",
+      "effective_period": "2013-2026",
+      "version": "1.1.0",
+      "license_notes": "U.S. federal government public data",
+      "local_path": "data/reference/verified_port_overrides.json",
+      "notes": "Override NOT applied to canonical data pending archival Schedule D verification. Current distcode.html lists Atlanta as 1704 and DHL-Hub LA as 2791. All 258 source rows for 1791 remain blank PORT_NAME and flagged unresolved."
+    },
+    {
+      "reference_id": "freight_weight_units_census",
+      "name": "U.S. Census International Trade Freight Weight Units (VES_WGT_MO / AIR_WGT_MO)",
+      "status": "verified",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/data/developers/data-sets/international-trade.html",
+      "retrieval_date": "2026-12-14",
+      "effective_period": "Monthly International Trade API",
+      "version": "2026-12-14",
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Verified: VES_WGT_MO and AIR_WGT_MO report gross monthly shipping weight in kilograms (inclusive of wrappings/boxes, excluding outer container vans)."
+    },
+    {
+      "reference_id": "hs10_hs6_descriptions",
+      "name": "HS-10 (HTS) and HS-6 Commodity Descriptions for Chapter 8481",
+      "status": "pending_retrieval",
+      "publisher": "U.S. International Trade Commission / U.S. Census Bureau",
+      "source_url": "https://www.census.gov/foreign-trade/schedules/b/index.html",
+      "retrieval_date": null,
+      "effective_period": "2010-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Pending official table download. Do not fabricate HS-10/HS-6 text descriptions."
+    },
+    {
+      "reference_id": "schedule_d_full_ports",
+      "name": "Official Full U.S. Census Schedule D Port Code Lookup",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/foreign-trade/schedules/d/distcode.html",
+      "retrieval_date": null,
+      "effective_period": "2013-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Full table pending. PORT='-' classified as port_total summary row; code 1791 flagged unresolved."
+    },
+    {
+      "reference_id": "state_code_lookup",
+      "name": "Official U.S. Census State/Territory Code Lookup",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/library/reference/code-lists/ansi.html",
+      "retrieval_date": null,
+      "effective_period": "2013-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Full table pending. STATE='-' is tagged as summary aggregate."
+    },
+    {
+      "reference_id": "mwts_data_type_codes",
+      "name": "U.S. Census EITS MWTS data_type_code Dictionary (incl. E_* variants)",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://api.census.gov/data/timeseries/eits/mwts/variables/data_type_code.json",
+      "retrieval_date": null,
+      "effective_period": "1992-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Pending direct API variable dictionary retrieval. E_* variants must not have fabricated definitions."
+    },
+    {
+      "reference_id": "concordance_hts_schedule_b",
+      "name": "HTS-to-Schedule-B Concordance",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/foreign-trade/reference/codes/index.html",
+      "retrieval_date": null,
+      "effective_period": "2010-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Pending official concordance download."
+    },
+    {
+      "reference_id": "concordance_hs_naics",
+      "name": "HS-to-NAICS Concordance",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/foreign-trade/reference/codes/index.html",
+      "retrieval_date": null,
+      "effective_period": "2010-2026",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Pending official concordance download."
+    },
+    {
+      "reference_id": "concordance_naics_2017_2022",
+      "name": "NAICS 2017-to-NAICS 2022 Concordance",
+      "status": "pending_retrieval",
+      "publisher": "U.S. Census Bureau",
+      "source_url": "https://www.census.gov/naics/?68967",
+      "retrieval_date": null,
+      "effective_period": "2017-2022",
+      "version": null,
+      "license_notes": "U.S. federal government public data",
+      "local_path": null,
+      "notes": "Pending official concordance download."
+    }
+  ]
+}
