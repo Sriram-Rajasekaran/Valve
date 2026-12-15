@@ -1,0 +1,53 @@
+{
+  "pipeline": "phase3a_market_intelligence",
+  "transform_version": "3.0.0-phase3a",
+  "schema_version": "1.0.0",
+  "processing_date_utc": "2026-12-15",
+  "phase2_source_manifest_sha256": "63af5e9f16d507a9eb8b6f1224f0290789e2f78868930bf709bb329d381e0af5",
+  "vintage_disclosure": {
+    "vintage_status": "single_snapshot_revised_no_alfred",
+    "real_time_leakage_free_backtest_supported": false,
+    "disclosure": "Historical figures reflect a single revised Census snapshot; ALFRED/vintage archives are unavailable."
+  },
+  "counts": {
+    "market_activity_rows": 148635,
+    "market_activity_metrics": [
+      "country_hhi",
+      "country_top1_share",
+      "country_top3_share",
+      "country_top5_share",
+      "effective_duty_rate",
+      "export_all_val_mo",
+      "export_all_val_mom_pct",
+      "export_all_val_yoy_pct",
+      "export_qty_mo",
+      "import_con_qty_mo",
+      "import_gen_val_mo",
+      "import_gen_val_mom_pct",
+      "import_gen_val_yoy_pct",
+      "port_air_wgt_mo_kg",
+      "port_gen_val_mo",
+      "port_ves_wgt_mo_kg",
+      "state_air_wgt_mo_kg",
+      "state_gen_val_mo",
+      "state_ves_wgt_mo_kg"
+    ],
+    "relationship_validation_rows": 10,
+    "indicators": 11,
+    "product_mapping_records": 6,
+    "industry_mapping_records": 6,
+    "events_total": 4,
+    "events_fact_verified": 3
+  },
+  "outputs": {
+    "market_activity_bytes": 1371966,
+    "relationship_validation_bytes": 9340
+  },
+  "limitations": [
+    "Public U.S. Census data only; not company/ERP demand.",
+    "Single revised snapshot (single_snapshot_revised_no_alfred).",
+    "PORT=1791 remains unresolved (258 rows, blank PORT_NAME, $109.3M air-only).",
+    "848180* (Gate, Ball, Butterfly) and 848190* (parts) remain Unmapped pending official HTS-10 text.",
+    "No causal claims made; no forecasting models trained."
+  ]
+}
